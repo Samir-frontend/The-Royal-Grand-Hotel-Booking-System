@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Royal Grand | Luxury Resort & Spa</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-leaf">&#10022;</div>
+    <p>The Royal Grand</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-logo">
+    <span class="logo-leaf">&#10022;</span>
+    <span class="logo-text">The Royal Grand</span>
+  </div>
+  <button class="nav-toggle" id="navToggle" onclick="toggleNav()">&#9776;</button>
+  <ul class="nav-menu" id="navMenu">
+    <li><a href="#home" onclick="closeNav()">Home</a></li>
+    <li><a href="#about" onclick="closeNav()">About</a></li>
+    <li><a href="#rooms" onclick="closeNav()">Rooms</a></li>
+    <li><a href="#dining" onclick="closeNav()">Dining</a></li>
+    <li><a href="#amenities" onclick="closeNav()">Amenities</a></li>
+    <li><a href="#gallery" onclick="closeNav()">Gallery</a></li>
+    <li><a href="#pricing" onclick="closeNav()">Pricing</a></li>
+    <li><a href="#booking" onclick="closeNav()" class="nav-book">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1920&h=1080&fit=crop')"></div>
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1920&h=1080&fit=crop')"></div>
+    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&h=1080&fit=crop')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tagline">Welcome to</p>
+    <h1 class="hero-title">The Royal Grand</h1>
+    <p class="hero-subtitle">Where Nature Meets Luxury</p>
+    <div class="hero-divider">
+      <span></span><span class="hero-leaf">&#10022;</span><span></span>
+    </div>
+    <p class="hero-desc">A sanctuary of serenity nestled amidst verdant landscapes, offering an unparalleled experience of natural luxury and timeless elegance.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-gold">Reserve Your Stay</a>
+      <a href="#rooms" class="btn-ghost">Explore Rooms</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+  <div class="hero-dots">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<section class="stats-bar">
+  <div class="stat-item">
+    <h3>25+</h3>
+    <p>Years of Excellence</p>
+  </div>
+  <div class="stat-divider">|</div>
+  <div class="stat-item">
+    <h3>48</h3>
+    <p>Luxury Rooms & Suites</p>
+  </div>
+  <div class="stat-divider">|</div>
+  <div class="stat-item">
+    <h3>5 Star</h3>
+    <p>Rating</p>
+  </div>
+  <div class="stat-divider">|</div>
+  <div class="stat-item">
+    <h3>12K+</h3>
+    <p>Happy Guests</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-img-side">
+    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700&h=900&fit=crop" alt="The Royal Grand Hotel">
+    <div class="about-badge">
+      <span>Est.</span>
+      <strong>1999</strong>
+    </div>
+  </div>
+  <div class="about-text-side">
+    <p class="section-eyebrow">Our Story</p>
+    <h2 class="section-title">A Legacy of <em>Natural Luxury</em></h2>
+    <div class="gold-line"></div>
+    <p>Nestled in the heart of nature, The Royal Grand has been a haven for discerning travellers seeking the perfect blend of wilderness and refinement. Our property spans across 12 acres of lush greenery, offering breathtaking views at every turn.</p>
+    <p>Every corner of our resort has been thoughtfully designed to honour the natural world — from the hand-carved wooden interiors to the open-air corridors that breathe with the forest around them.</p>
+    <div class="about-features">
+      <div class="about-feature"><span>—</span><p>Eco-Certified Luxury Property</p></div>
+      <div class="about-feature"><span>—</span><p>Award-Winning Hospitality</p></div>
+      <div class="about-feature"><span>—</span><p>Farm-to-Table Dining</p></div>
+      <div class="about-feature"><span>—</span><p>24/7 Personalised Service</p></div>
+    </div>
+    <a href="#booking" class="btn-gold">Plan Your Visit</a>
+  </div>
+</section>
+
+<!-- ROOMS -->
+<section class="rooms" id="rooms">
+  <div class="section-header-center">
+    <p class="section-eyebrow">Accommodations</p>
+    <h2 class="section-title">Rooms & <em>Suites</em></h2>
+    <div class="gold-line center"></div>
+    <p class="section-sub">Each room is a private sanctuary, blending natural materials with modern comfort.</p>
+  </div>
+  <div class="rooms-grid">
+
+    <!-- Deluxe Room -->
+    <div class="room-card">
+      <div class="room-img">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&h=400&fit=crop" alt="Deluxe Room">
+        <div class="room-badge">From &#8377;8,500/night</div>
+      </div>
+      <div class="room-body">
+        <h3>Deluxe Room</h3>
+        <p>Elegant comfort with garden views, king-size bed and premium amenities for a restful stay.</p>
+        <div class="room-amenities">
+          <span>King Bed</span><span>Free WiFi</span><span>AC</span><span>Bathtub</span>
+        </div>
+        <a href="#booking" class="btn-room">Book Now</a>
+      </div>
+    </div>
+
+    <!-- Royal Suite -->
+    <div class="room-card featured">
+      <div class="room-img">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&h=400&fit=crop" alt="Royal Suite">
+        <div class="room-badge gold-badge">From &#8377;18,000/night</div>
+        <div class="room-tag">Most Popular</div>
+      </div>
+      <div class="room-body">
+        <h3>Royal Suite</h3>
+        <p>Our finest offering — a sprawling suite with private balcony, plunge pool and butler service.</p>
+        <div class="room-amenities">
+          <span>King Bed</span><span>Plunge Pool</span><span>Butler</span><span>Mini Bar</span>
+        </div>
+        <a href="#booking" class="btn-room gold-btn">Book Now</a>
+      </div>
+    </div>
+
+    <!-- Garden Villa -->
+    <div class="room-card">
+      <div class="room-img">
+        <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=600&h=400&fit=crop" alt="Garden Villa">
+        <div class="room-badge">From &#8377;14,000/night</div>
+      </div>
+      <div class="room-body">
+        <h3>Garden Villa</h3>
+        <p>A private villa surrounded by tropical gardens with an outdoor shower and open-plan living.</p>
+        <div class="room-amenities">
+          <span>Garden View</span><span>Outdoor Shower</span><span>Fireplace</span><span>Kitchenette</span>
+        </div>
+        <a href="#booking" class="btn-room">Book Now</a>
+      </div>
+    </div>
+
+    <!-- Family Suite -->
+    <div class="room-card">
+      <div class="room-img">
+        <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=600&h=400&fit=crop" alt="Family Suite">
+        <div class="room-badge">From &#8377;12,000/night</div>
+      </div>
+      <div class="room-body">
+        <h3>Family Suite</h3>
+        <p>Spacious two-bedroom suite designed for families with a cosy living area and children's amenities.</p>
+        <div class="room-amenities">
+          <span>2 Bedrooms</span><span>Family Friendly</span><span>Game Zone</span><span>Dining Area</span>
+        </div>
+        <a href="#booking" class="btn-room">Book Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DINING -->
+<section class="dining" id="dining">
+  <div class="dining-overlay"></div>
+  <div class="dining-content">
+    <p class="section-eyebrow light">Restaurant & Bar</p>
+    <h2 class="section-title light">A Feast for the <em>Senses</em></h2>
+    <div class="gold-line center"></div>
+    <p class="dining-desc">Our award-winning restaurant, The Canopy, serves exquisite farm-to-table cuisine inspired by local flavours and international culinary traditions. Dine under an open sky surrounded by the sounds of nature.</p>
+    <div class="dining-highlights">
+      <div class="dining-item">
+        <div class="dining-icon">I</div>
+        <h4>The Canopy Restaurant</h4>
+        <p>Open-air fine dining with panoramic forest views. Breakfast, lunch & dinner.</p>
+      </div>
+      <div class="dining-item">
+        <div class="dining-icon">II</div>
+        <h4>The Jungle Bar</h4>
+        <p>Handcrafted cocktails and rare spirits in a stunning treetop setting.</p>
+      </div>
+      <div class="dining-item">
+        <div class="dining-icon">III</div>
+        <h4>Garden Cafe</h4>
+        <p>Light bites, artisanal coffee and fresh juices in a serene garden setting.</p>
+      </div>
+      <div class="dining-item">
+        <div class="dining-icon">IV</div>
+        <h4>Private Dining</h4>
+        <p>Bespoke dining experiences in your room, villa or a secluded garden spot.</p>
+      </div>
+    </div>
+    <a href="#booking" class="btn-gold">Reserve a Table</a>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="amenities" id="amenities">
+  <div class="section-header-center">
+    <p class="section-eyebrow">Facilities</p>
+    <h2 class="section-title">World-Class <em>Amenities</em></h2>
+    <div class="gold-line center"></div>
+    <p class="section-sub">Every facility designed to restore, rejuvenate and delight.</p>
+  </div>
+  <div class="amenities-grid">
+
+    <!-- Infinity Pool -->
+    <div class="amenity-card">
+      <div class="amenity-img">
+        <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=500&h=350&fit=crop" alt="Infinity Pool">
+      </div>
+      <div class="amenity-body">
+        <div class="amenity-icon">Pool</div>
+        <h3>Infinity Pool</h3>
+        <p>Our stunning infinity pool merges seamlessly with the forest horizon. Open 6AM to 10PM.</p>
+      </div>
+    </div>
+
+    <!-- Spa -->
+    <div class="amenity-card">
+      <div class="amenity-img">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=500&h=350&fit=crop" alt="Spa">
+      </div>
+      <div class="amenity-body">
+        <div class="amenity-icon">Spa</div>
+        <h3>Royal Spa & Wellness</h3>
+        <p>Ancient healing rituals meet modern therapies in our award-winning spa sanctuary.</p>
+      </div>
+    </div>
+
+    <!-- Fitness -->
+    <div class="amenity-card">
+      <div class="amenity-img">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=500&h=350&fit=crop" alt="Fitness Center">
+      </div>
+      <div class="amenity-body">
+        <div class="amenity-icon">Fitness</div>
+        <h3>Fitness Centre</h3>
+        <p>State-of-the-art equipment with personal trainers, yoga decks and meditation gardens.</p>
+      </div>
+    </div>
+
+    <!-- Gardens -->
+    <div class="amenity-card">
+      <div class="amenity-img">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=500&h=350&fit=crop" alt="Heritage Gardens">
+      </div>
+      <div class="amenity-body">
+        <div class="amenity-icon">Garden</div>
+        <h3>Heritage Gardens</h3>
+        <p>12 acres of manicured gardens with rare botanical species, walking trails and bird watching.</p>
+      </div>
+    </div>
+
+    <!-- Ayurvedic -->
+    <div class="amenity-card">
+      <div class="amenity-img">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=500&h=350&fit=crop" alt="Ayurvedic Treatments">
+      </div>
+      <div class="amenity-body">
+        <div class="amenity-icon">Ayurveda</div>
+        <h3>Ayurvedic Treatments</h3>
+        <p>Traditional Ayurvedic therapies and herbal treatments for complete mind-body balance.</p>
+      </div>
+    </div>
+
+    <!-- Events -->
+    <div class="amenity-card">
+      <div class="amenity-img">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=500&h=350&fit=crop" alt="Events Hall">
+      </div>
+      <div class="amenity-body">
+        <div class="amenity-icon">Events</div>
+        <h3>Event & Banquet Hall</h3>
+        <p>Elegant venues for weddings, corporate events and celebrations amidst natural splendour.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-header-center">
+    <p class="section-eyebrow">Visual Journey</p>
+    <h2 class="section-title">Our <em>Gallery</em></h2>
+    <div class="gold-line center"></div>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item large">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop" alt="Hotel Exterior">
+      <div class="gallery-overlay"><span>Hotel Exterior</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop" alt="Deluxe Room">
+      <div class="gallery-overlay"><span>Deluxe Room</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=400&h=300&fit=crop" alt="Pool">
+      <div class="gallery-overlay"><span>Infinity Pool</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&h=300&fit=crop" alt="Spa">
+      <div class="gallery-overlay"><span>Royal Spa</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=300&fit=crop" alt="Restaurant">
+      <div class="gallery-overlay"><span>The Canopy</span></div>
+    </div>
+    <div class="gallery-item large">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&h=600&fit=crop" alt="Garden Villa">
+      <div class="gallery-overlay"><span>Garden Villa</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400&h=300&fit=crop" alt="Gardens">
+      <div class="gallery-overlay"><span>Heritage Gardens</span></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=300&fit=crop" alt="Royal Suite">
+      <div class="gallery-overlay"><span>Royal Suite</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="section-header-center">
+    <p class="section-eyebrow">Packages</p>
+    <h2 class="section-title">Stay <em>Packages</em></h2>
+    <div class="gold-line center"></div>
+    <p class="section-sub">Choose the perfect package for your dream getaway.</p>
+  </div>
+  <div class="pricing-grid">
+
+    <!-- Garden Escape -->
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <p class="pricing-name">Garden Escape</p>
+        <div class="pricing-price">
+          <span class="currency">&#8377;</span>
+          <span class="amount">8,500</span>
+          <span class="per">/night</span>
+        </div>
+      </div>
+      <ul class="pricing-features">
+        <li>Deluxe Room</li>
+        <li>Breakfast Included</li>
+        <li>Garden Access</li>
+        <li>Free WiFi</li>
+        <li>Welcome Drink</li>
+        <li class="disabled">Spa Access</li>
+        <li class="disabled">Airport Transfer</li>
+      </ul>
+      <a href="#booking" class="btn-pricing">Book This Package</a>
+    </div>
+
+    <!-- Royal Retreat -->
+    <div class="pricing-card popular">
+      <div class="popular-tag">Best Value</div>
+      <div class="pricing-header">
+        <p class="pricing-name">Royal Retreat</p>
+        <div class="pricing-price">
+          <span class="currency">&#8377;</span>
+          <span class="amount">14,000</span>
+          <span class="per">/night</span>
+        </div>
+      </div>
+      <ul class="pricing-features">
+        <li>Garden Villa</li>
+        <li>Breakfast & Dinner</li>
+        <li>Spa Session (1hr)</li>
+        <li>Free WiFi</li>
+        <li>Welcome Hamper</li>
+        <li>Pool Access</li>
+        <li class="disabled">Airport Transfer</li>
+      </ul>
+      <a href="#booking" class="btn-pricing gold-pricing-btn">Book This Package</a>
+    </div>
+
+    <!-- Grand Luxury -->
+    <div class="pricing-card">
+      <div class="pricing-header">
+        <p class="pricing-name">Grand Luxury</p>
+        <div class="pricing-price">
+          <span class="currency">&#8377;</span>
+          <span class="amount">22,000</span>
+          <span class="per">/night</span>
+        </div>
+      </div>
+      <ul class="pricing-features">
+        <li>Royal Suite</li>
+        <li>All Meals Included</li>
+        <li>Unlimited Spa</li>
+        <li>Butler Service</li>
+        <li>Airport Transfer</li>
+        <li>Private Dining</li>
+        <li>Plunge Pool</li>
+      </ul>
+      <a href="#booking" class="btn-pricing">Book This Package</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-header-center">
+    <p class="section-eyebrow">Guest Reviews</p>
+    <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+    <div class="gold-line center"></div>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>"An absolutely magical experience. The Royal Grand exceeded every expectation — the rooms, the food, the spa — all exceptional. We will return."</p>
+      <div class="guest-info">
+        <strong>Priya Sharma</strong>
+        <span>Mumbai</span>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>"The Garden Villa was our favourite — waking up to birdsong and fresh air, completely surrounded by nature. Truly a once-in-a-lifetime stay."</p>
+      <div class="guest-info">
+        <strong>Rahul & Meera Kapoor</strong>
+        <span>Delhi</span>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <p>"The Canopy Restaurant is world-class. Every dish was a work of art. The staff remembered our names from day one — outstanding personal service."</p>
+      <div class="guest-info">
+        <strong>Ananya Reddy</strong>
+        <span>Bangalore</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-inner">
+    <div class="section-header-center">
+      <p class="section-eyebrow light">Reservations</p>
+      <h2 class="section-title light">Book Your <em>Stay</em></h2>
+      <div class="gold-line center"></div>
+    </div>
+    <form class="booking-form" onsubmit="submitBooking(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="bname" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="bemail" placeholder="your@email.com" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="bphone" placeholder="+91 XXXXX XXXXX">
+        </div>
+        <div class="form-group">
+          <label>Room Type</label>
+          <select id="broom">
+            <option value="">Select Room</option>
+            <option>Deluxe Room — &#8377;8,500/night</option>
+            <option>Royal Suite — &#8377;18,000/night</option>
+            <option>Garden Villa — &#8377;14,000/night</option>
+            <option>Family Suite — &#8377;12,000/night</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Check-In Date</label>
+          <input type="date" id="bcheckin" required>
+        </div>
+        <div class="form-group">
+          <label>Check-Out Date</label>
+          <input type="date" id="bcheckout" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Adults</label>
+          <select id="badults">
+            <option>1 Adult</option>
+            <option>2 Adults</option>
+            <option>3 Adults</option>
+            <option>4 Adults</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Children</label>
+          <select id="bchildren">
+            <option>No Children</option>
+            <option>1 Child</option>
+            <option>2 Children</option>
+            <option>3 Children</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group full">
+        <label>Special Requests</label>
+        <textarea id="brequest" rows="3" placeholder="Any special requests or requirements..."></textarea>
+      </div>
+      <button type="submit" class="btn-booking">Confirm Reservation</button>
+      <p id="bookingMsg"></p>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-header-center">
+    <p class="section-eyebrow">Get In Touch</p>
+    <h2 class="section-title">Find <em>Us</em></h2>
+    <div class="gold-line center"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="contact-icon">Loc.</div>
+      <h4>Location</h4>
+      <p>The Royal Grand Resort, Forest Valley Road, Coorg, Karnataka — 571201</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">Tel.</div>
+      <h4>Reservations</h4>
+      <p>+91 98765 43210</p>
+      <p>+91 80000 12345</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">Mail</div>
+      <h4>Email Us</h4>
+      <p>reservations@royalgrand.in</p>
+      <p>info@royalgrand.in</p>
+    </div>
+    <div class="contact-card">
+      <div class="contact-icon">Time</div>
+      <h4>Check-In / Out</h4>
+      <p>Check-In: 2:00 PM</p>
+      <p>Check-Out: 11:00 AM</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h3>&#10022; The Royal Grand</h3>
+      <p>Where Nature Meets Luxury. A sanctuary of serenity, crafted for those who seek the extraordinary.</p>
+      <div class="footer-social">
+        <a href="#">Fb</a>
+        <a href="#">Ig</a>
+        <a href="#">Tw</a>
+        <a href="#">Yt</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#rooms">Rooms & Suites</a></li>
+        <li><a href="#dining">Dining</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Book Now</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Experiences</h4>
+      <ul>
+        <li><a href="#">Nature Walks</a></li>
+        <li><a href="#">Bird Watching</a></li>
+        <li><a href="#">Yoga & Meditation</a></li>
+        <li><a href="#">Cooking Classes</a></li>
+        <li><a href="#">Wedding Packages</a></li>
+        <li><a href="#">Corporate Events</a></li>
+      </ul>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>Coorg, Karnataka, India</p>
+      <p>+91 98765 43210</p>
+      <p>info@royalgrand.in</p>
+      <p>Open 24 Hours</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 The Royal Grand Resort & Spa. All Rights Reserved.</p>
+    <p>Crafted for those who seek the extraordinary</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()">&#8593;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
